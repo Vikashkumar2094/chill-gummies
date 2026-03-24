@@ -1,73 +1,194 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Chill Gummies</title>
-  <style>
-    body {
-      font-family: Arial;
-      margin: 0;
-      background: #0f172a;
-      color: white;
-      text-align: center;
-    }
-    header {
-      padding: 40px;
-      background: #1e293b;
-    }
-    section {
-      padding: 40px;
-    }
-    .card {
-      display: inline-block;
-      background: #1e293b;
-      padding: 20px;
-      margin: 10px;
-      border-radius: 10px;
-      width: 200px;
-    }
-    input, textarea {
-      width: 80%;
-      padding: 10px;
-      margin: 10px;
-      border-radius: 5px;
-      border: none;
-    }
-    button {
-      padding: 10px 20px;
-      background: #22c55e;
-      border: none;
-      border-radius: 5px;
-      cursor: pointer;
-    }
-  </style>
+<meta charset="UTF-8">
+<title>Chill Gummies</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #020617;
+  position: sticky;
+  top: 0;
+}
+nav h2 { color: #22c55e; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1604908176997-431c9ecb2f7e') center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 50px;
+}
+.hero h1 {
+  font-size: 50px;
+}
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: #22c55e;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 60px 20px;
+  text-align: center;
+}
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card {
+  background: #1e293b;
+  border-radius: 12px;
+  margin: 15px;
+  width: 250px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+.card:hover { transform: scale(1.05); }
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card h3 { margin: 10px 0; }
+
+/* REVIEWS */
+.reviews {
+  padding: 60px;
+  background: #020617;
+  text-align: center;
+}
+.review {
+  margin: 20px auto;
+  max-width: 500px;
+  font-style: italic;
+}
+
+/* FORM */
+.form-section {
+  padding: 60px;
+  text-align: center;
+}
+input, textarea {
+  width: 80%;
+  padding: 12px;
+  margin: 10px;
+  border-radius: 6px;
+  border: none;
+}
+button {
+  padding: 12px 25px;
+  background: #22c55e;
+  border: none;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #020617;
+  font-size: 14px;
+}
+</style>
 </head>
 
 <body>
 
-<header>
-  <h1>Chill Gummies 🍬</h1>
-  <p>Relax. Unwind. Feel Better.</p>
-</header>
+<!-- NAV -->
+<nav>
+  <h2>Chill Gummies</h2>
+  <div>
+    <a href="#products">Products</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
 
-<section>
-  <h2>Our Products</h2>
-  <div class="card">Relax Gummies</div>
-  <div class="card">Sleep Gummies</div>
-  <div class="card">Focus Gummies</div>
+<!-- HERO -->
+<section class="hero">
+  <h1>Relax. Recharge. Repeat.</h1>
+  <p>Premium herbal gummies for modern lifestyle</p>
+  <button onclick="document.getElementById('contact').scrollIntoView()">Get Early Access</button>
 </section>
 
-<section>
-  <h2>Request / Negotiate</h2>
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <h2>Our Gummies</h2>
 
-  <!-- Option 1: Email (no backend needed) -->
+  <div class="product-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1590080876278-63d0a1dfdd8d">
+      <h3>Relax Gummies</h3>
+      <p>Stress relief blend</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1615486361247-3f63e3b2a644">
+      <h3>Sleep Gummies</h3>
+      <p>Better sleep support</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38">
+      <h3>Focus Gummies</h3>
+      <p>Boost clarity & energy</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <h2>What People Say</h2>
+
+  <div class="review">“These gummies changed my routine completely!” ⭐⭐⭐⭐⭐</div>
+  <div class="review">“Super calming and tastes amazing.” ⭐⭐⭐⭐⭐</div>
+  <div class="review">“Waiting for launch! Already obsessed.” ⭐⭐⭐⭐⭐</div>
+
+</section>
+
+<!-- FORM -->
+<section class="form-section" id="contact">
+  <h2>Request Early Access / Bulk Deals</h2>
+
   <form action="https://formspree.io/f/YOUR_ID" method="POST">
     <input type="text" name="name" placeholder="Your Name" required><br>
     <input type="email" name="email" placeholder="Your Email" required><br>
-    <textarea name="message" placeholder="Your request"></textarea><br>
+    <textarea name="message" placeholder="Your request or negotiation"></textarea><br>
     <button type="submit">Submit</button>
   </form>
-
 </section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Chill Gummies | Coming Soon
+</footer>
 
 </body>
 </html>
