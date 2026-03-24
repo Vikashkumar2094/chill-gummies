@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chill Gummies</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 40px;
+      background: #1e293b;
+    }
+    section {
+      padding: 40px;
+    }
+    .card {
+      display: inline-block;
+      background: #1e293b;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      width: 200px;
+    }
+    input, textarea {
+      width: 80%;
+      padding: 10px;
+      margin: 10px;
+      border-radius: 5px;
+      border: none;
+    }
+    button {
+      padding: 10px 20px;
+      background: #22c55e;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Chill Gummies 🍬</h1>
+  <p>Relax. Unwind. Feel Better.</p>
+</header>
+
+<section>
+  <h2>Our Products</h2>
+  <div class="card">Relax Gummies</div>
+  <div class="card">Sleep Gummies</div>
+  <div class="card">Focus Gummies</div>
+</section>
+
+<section>
+  <h2>Request / Negotiate</h2>
+
+  <!-- Option 1: Email (no backend needed) -->
+  <form action="https://formspree.io/f/YOUR_ID" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required><br>
+    <input type="email" name="email" placeholder="Your Email" required><br>
+    <textarea name="message" placeholder="Your request"></textarea><br>
+    <button type="submit">Submit</button>
+  </form>
+
+</section>
+
+</body>
+</html>
